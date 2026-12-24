@@ -38,7 +38,7 @@ This module hooks both points in `com.android.systemui`:
 
 ## Installation / Kurulum
 
-1. Download or build `OneUIStatusBarMoreIcons.apk` and install it on your device:
+1. Download `OneUIStatusBarMoreIcons.apk` from the [**Releases**](https://github.com/mmorcali3/OneUI-StatusBar-More-Icons/releases/latest) page (or build it from source) and install it on your device:
    ```bash
    adb install -r OneUIStatusBarMoreIcons.apk
    ```
@@ -77,8 +77,7 @@ The script compiles `HookEntry.java`, packages `classes.dex` and resources with 
 ├── src/com/oneui/statusbaricons/
 │   └── HookEntry.java           # SystemUI hooks
 ├── stubs/                       # Minimal compile-only Xposed API stubs
-├── build.ps1                    # Standalone Windows build script
-└── OneUIStatusBarMoreIcons.apk  # Prebuilt signed module APK
+└── build.ps1                    # Standalone Windows build script
 ```
 
 ---
