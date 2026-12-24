@@ -1,0 +1,14 @@
+# Build outputs
+build/
+*.idsig
+
+# Signing keys (never commit private keystores!)
+*.jks
+*.keystore
+*.p12
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
